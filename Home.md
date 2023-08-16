@@ -9,6 +9,9 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Events
 
+[Link to Events Page](https://github.com/GSA/gtcop-wiki/wiki/Events)
+
+
 
 ## Join
 Receive updates and more information on joining the GtCoP by filling out this [interest form](https://touchpoints.app.cloud.gov/touchpoints/119b1515/submit).
