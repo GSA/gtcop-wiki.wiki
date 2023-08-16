@@ -1,12 +1,10 @@
-## Events
-
 ### August 2023
 
 **22 August 2023: An introduction to the SpatioTemporal Asset Catalog (STAC) and how its used to explore NASA's Earth Observation Data**
 
 **Tuesday, August 22nd, 2023 12:00 PM – 1 PM ET**
 
-Video of Event: link to follow after event
+Video of Event: [link to follow after event]
 
 The ‘’’SpatioTemporal Asset Catalog (STAC)’’’ specification provides a common language for earth observation (EO) data. STAC is used to power data discovery, visualization, train ML models, and perform Earth data science. By putting data into STAC, we can dynamically select parts of large catalogs of data, combine them together, and derive insights in multiple ways.
 
@@ -36,10 +34,9 @@ We hope more data providers across the federal government will adopt STAC so tha
 '''Join!'''
 
 Join on your computer, mobile app or room device:
-[meet.google.com/hcn-jssu-bzp Click here to join the meeting.]
+https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122
 
 Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
-[https://tel.meet/hcn-jssu-bzp?pin=8891401669038 More phone numbers:]
-
+https://tel.meet/hcn-jssu-bzp?pin=8891401669038 
 
 '''[https://github.com/GSA/gtcop-wiki GtCOP Homepage]'''
