@@ -1,6 +1,6 @@
 ### August 2023
 
-**August 22 2023: An introduction to the SpatioTemporal Asset Catalog (STAC) and how its used to explore NASA's Earth Observation Data**
+**An introduction to the SpatioTemporal Asset Catalog (STAC) and how its used to explore NASA's Earth Observation Data**
 
 _Tuesday, August 22nd, 2023 12:00 PM – 1 PM ET_
 
