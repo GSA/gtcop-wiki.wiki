@@ -7,7 +7,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 - Connect IT professionals supporting geospatial programs: Improve coordination & collaboration relative to IT modernization 
 - Share the courage to change (related to IT modernization) across the geospatial programs in the government.
 
-[**Link To Events**](https://github.com/GSA/gtcop-wiki/wiki/Events)
+## Upcoming Events
+
+[September 2023](https://github.com/GSA/gtcop-wiki/wiki/September-2023:-Geospatial-at-State-Department)
+
+## Past Events
+
+[August 2023](https://github.com/GSA/gtcop-wiki/wiki/August-2023:-SpatioTemporal-Asset-Catalog)
 
 ## Join
 Receive updates and more information on joining the GtCoP by filling out this [interest form](https://touchpoints.app.cloud.gov/touchpoints/119b1515/submit).
