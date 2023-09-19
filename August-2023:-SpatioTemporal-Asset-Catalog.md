@@ -8,7 +8,7 @@ Join on your computer, mobile app or room device:
 Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
 [Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
 
-[Video of Event:](https://drive.google.com/file/d/1H7bDIH0NL5IIyHIq0iyKZ5eV-6oyj7TK/view?usp=drive_link]
+[Video of Event:](https://drive.google.com/file/d/1H7bDIH0NL5IIyHIq0iyKZ5eV-6oyj7TK/view?usp=drive_link)
 
 The **SpatioTemporal Asset Catalog (STAC)** specification provides a common language for earth observation (EO) data. STAC is used to power data discovery, visualization, train ML models, and perform Earth data science. By putting data into STAC, we can dynamically select parts of large catalogs of data, combine them together, and derive insights in multiple ways.
 
