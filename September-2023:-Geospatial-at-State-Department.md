@@ -8,7 +8,7 @@ Join on your computer, mobile app or room device:
 Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
 [Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
 
-Video: **Available Following Event**
+Video: [Link to Recording](https://drive.google.com/file/d/1akIdXsLGU9j7rPZpnxjvr_FEw6M9jQYK/view?usp=drive_link )
 
 
 **Agenda:**
