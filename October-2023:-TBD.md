@@ -1,6 +1,6 @@
-Oct24 2023: 
+**Oct24 2023:**
 
-Tuesday, October 24th, 2023 12:00 PM – 1 PM ET
+**_Tuesday, October 24th, 2023 12:00 PM – 1 PM ET_**
 
 Join on your computer, mobile app or room device: [Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
 
