@@ -13,6 +13,8 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Past Events
 
+[September 2023](https://github.com/GSA/gtcop-wiki/wiki/September-2023:-Geospatial-at-State-Department)
+
 [August 2023](https://github.com/GSA/gtcop-wiki/wiki/August-2023:-SpatioTemporal-Asset-Catalog)
 
 ## Join
