@@ -1,5 +1,5 @@
-**Oct 2023: eoAPI: Earth Observation Data at Scale - Open-Source & Deployed in Minutes
-**)
+**Oct 202 eoAPI: Earth Observation Data at Scale - Open-Source & Deployed in Minutes
+**
 
 **_Tuesday, October 24th, 2023 12:00 PM – 1 PM ET_**
 
