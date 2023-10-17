@@ -13,7 +13,7 @@ Video: to be shared after the event
 
 **Speakers:**
 
-
+(TBD)
 
 Join on your computer, mobile app or room device:
 [Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
