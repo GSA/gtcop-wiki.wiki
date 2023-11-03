@@ -9,9 +9,11 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-[October 2023](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
+[November 2023] (https://github.com/GSA/gtcop-wiki/wiki/November-2023:-TBD)
 
 ## Past Events
+
+[October 2023](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
 
 [September 2023](https://github.com/GSA/gtcop-wiki/wiki/September-2023:-Geospatial-at-State-Department)
 
