@@ -8,7 +8,7 @@ Join on your computer, mobile app or room device:
 Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
 [Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
 
-Video: to be shared after the event
+Video: [Link To Recording](https://drive.google.com/file/d/1Jb26l9Fd3_vV2dOcwxJOx4prgo1VERfW/view?usp=sharing)
 
 In an era where quick, scalable access to Earth observation data is increasingly critical, **eoAPI is a comprehensive solution that integrates crucial open-source components to manage and serve such data efficiently. This presentation aims to unravel the power and flexibility of eoAPI as the connective tissue that brings together a suite of specialized open-source tools:
 **pgSTAC**: An optimized Postgres schema designed to index and search large-scale STAC collections, enabling efficient cataloging of cloud data.
