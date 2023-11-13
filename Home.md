@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-[November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-TBD)
+[November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
 
 ## Past Events
 
