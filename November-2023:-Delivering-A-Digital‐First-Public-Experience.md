@@ -1,4 +1,4 @@
-**Nov 2023: more to follow**
+**Nov 2023: Delivering A Digital-First Public Experience**
 
 **_Tuesday, November 21st, 2023 12:00 PM – 1 PM ET_**
 
