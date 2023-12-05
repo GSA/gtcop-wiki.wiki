@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-[January 2024: NASA MAAP]
+[January 2024: NASA MAAP](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
 
 [January 2024: Spatial Knowledge Graphs]
 
