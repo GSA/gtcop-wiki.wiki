@@ -9,9 +9,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-[November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
+[January 2024: NASA MAAP]
+
+[January 2024: Spatial Knowledge Graphs]
+
+
 
 ## Past Events
+
+[November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
 
 [October 2023](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
 
