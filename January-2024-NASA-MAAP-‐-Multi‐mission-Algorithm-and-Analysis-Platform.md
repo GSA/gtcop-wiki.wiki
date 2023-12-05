@@ -1,7 +1,7 @@
 
-**Dec 2023: NASA MAAP - Multi-mission Algorithm and Analysis Platform**
+**Jan 2024: NASA MAAP - Multi-mission Algorithm and Analysis Platform**
 
-**_Tuesday, December 21st, 2023 12:00 PM – 1 PM ET_**
+**_Tuesday, January 9th, 2024 12:00 PM – 1 PM ET_**
 
 Join on your computer, mobile app or room device:
 [Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
