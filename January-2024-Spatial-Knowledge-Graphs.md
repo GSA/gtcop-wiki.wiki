@@ -3,10 +3,8 @@
 **_Tuesday, January 23rd, 2023 12:00 PM – 1 PM ET_**
 
 Join on your computer, mobile app or room device:
-[Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
+[Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
-Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
-[Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
 
 Video: to be shared after the event
 
@@ -24,10 +22,9 @@ Knowledge sharing is increasingly being recognized as necessary to address socie
 
 
 Join on your computer, mobile app or room device:
-[Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
+[Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
-Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
-[Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
+
 
 **Join The Geospatial Technologies Community of Practice**
 
