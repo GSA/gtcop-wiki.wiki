@@ -16,7 +16,7 @@ Knowledge sharing is increasingly being recognized as necessary to address socie
 
 **Speakers:**
 
-**Joel Schlagel** …
+**Joel Schlagel** is research physical scientist with a career-long focus on spatial data management, data modeling, and information systems.    He serves as the technical lead for [geoplatform.gov](http://geoplatform.gov/) where he is responsible for overall system design and operation.
 
 **Nathan McEachen** is the founder, CEO, and CTO of TerraFrame, which specializes in developing open-source GIS, remote sensing, and knowledge interoperability solutions. He obtained his bachelor’s degree in computer science from Cal Poly San Luis Obispo and a master’s degree in computer science from Colorado State University. He is academically published in the fields of software testing, model driven engineering, disease intervention, and spatial information sciences. 
 
