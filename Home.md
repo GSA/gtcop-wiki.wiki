@@ -11,7 +11,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 
 
-[February 2024: An Overview of SpatioTemporal Asset Catalog](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
+[February 2024: An Overview of SpatioTemporal Asset Catalog](https://github.com/GSA/gtcop-wiki/wiki/February-2024-Element-84-STAC-Spatio-Temporal-Asset-Catalog)
 
 
 
