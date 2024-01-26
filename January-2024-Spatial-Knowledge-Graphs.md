@@ -6,7 +6,7 @@ Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
 
-Video: to be shared after the event
+Video: [Link To Recording](https://drive.google.com/file/d/1JG5tXZ938kMUarHpp7xgO3_Pt3zNy5hf/view?usp=drive_link)
 
 
 Knowledge sharing is increasingly being recognized as necessary to address societal, economic, environmental, and public health challenges. This often requires collaboration between federal, local, and tribal governments along with the private sector, nonprofit organizations, and institutions of higher education. The development of knowledge-centric instead of data-centric approaches will be needed for this to be achieved. Spatial knowledge graphs (SKG) can be useful for facilitating knowledge sharing and collaboration between different organizations when they can be made interoperable with machine-to-machine readable interfaces. A spatial knowledge mesh (SKM) is an architecture currently in development that is an adaptation of a data mesh to automate interoperability and dependency management between SKGs curated by different organizations. This concept was inspired by learnings from the development of open-source interoperability software solutions to support public health and national spatial data infrastructures (NSDI) in developing countries. The need for a graph dependency management repository was identified and implemented. Managing dependencies between interlinked SKGs is conceptually similar to how a code repository manages dependencies between software components. An overview of the SKM architecture will be provided and the current implementations for the U.S. Army Corps of Engineers and the U.S. Department of Interior.
