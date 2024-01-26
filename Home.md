@@ -17,9 +17,10 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Past Events
 
-[January 2024 #2](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
 
-[January 2024 #1](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
+[January 2024 #2](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
+
+[January 2024 #1](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
 
 [November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
 
