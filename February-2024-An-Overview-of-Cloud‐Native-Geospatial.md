@@ -13,10 +13,7 @@ Specifically, we will delve into explanations of components for discovery (STAC)
 
 **Speakers:**
 
-‘’’Matt Hanson’’’ is the Geospatial Engineering Lead at Element 84. Matt has had a keen passion in the imaging sciences nearly his whole life. From yearbook photographer to photographic and imaging science at Rochester Institute of Technology (RIT), Matt has worked as a remote sensing data scientist and software developer for over 25 years. In the last several years, he has been a key contributor to the STAC specification and the development of the open-source ecosystem for cloud-native geospatial. A very active member of the community, Matt can be seen regularly at open-source and earth observation conferences and community events.
-
-
-
+Matt Hanson is the Geospatial Engineering Lead at Element 84. Matt has had a keen passion in the imaging sciences nearly his whole life. From yearbook photographer to photographic and imaging science at Rochester Institute of Technology (RIT), Matt has worked as a remote sensing data scientist and software developer for over 25 years. In the last several years, he has been a key contributor to the STAC specification and the development of the open-source ecosystem for cloud-native geospatial. A very active member of the community, Matt can be seen regularly at open-source and earth observation conferences and community events.
 
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
