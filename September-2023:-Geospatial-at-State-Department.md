@@ -1,14 +1,8 @@
 **Sep 2023: US State Department**
 
-**_Tuesday, September 26th, 2023 12:00 PM – 1 PM ET_**
+_Tuesday, September 26th, 2023 12:00 PM – 1 PM ET_
 
-Join on your computer, mobile app or room device:
-[Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
-
-Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
-[Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
-
-Video: [Link to Recording](https://drive.google.com/file/d/1akIdXsLGU9j7rPZpnxjvr_FEw6M9jQYK/view?usp=drive_link )
+**Video: [Link to Recording](https://drive.google.com/file/d/1akIdXsLGU9j7rPZpnxjvr_FEw6M9jQYK/view?usp=drive_link )**
 
 
 **Agenda:**
