@@ -9,11 +9,9 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-
-
-[Feb 2024: An Overview of Cloud-Native Geospatial](https://github.com/GSA/gtcop-wiki/wiki/February-2024-An-Overview-of-Cloud%E2%80%90Native-Geospatial)
-
-
+* [Feb 2024: An Overview of Cloud-Native Geospatial](https://github.com/GSA/gtcop-wiki/wiki/February-2024-An-Overview-of-Cloud%E2%80%90Native-Geospatial)
+* Mar 2024
+* Apr 2024
 
 ## Past Events
 
