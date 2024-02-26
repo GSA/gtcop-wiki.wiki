@@ -11,18 +11,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 
 
-[February 2024: An Overview of SpatioTemporal Asset Catalog](https://github.com/GSA/gtcop-wiki/wiki/February-2024-An-Overview-of-Cloud%E2%80%90Native-Geospatial)
+[Feb 2024: An Overview of Cloud-Native Geospatial](https://github.com/GSA/gtcop-wiki/wiki/February-2024-An-Overview-of-Cloud%E2%80%90Native-Geospatial)
 
 
 
 ## Past Events
 
-
-[January 2024 #2](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
-
-[January 2024 #1](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
-
-[November 2023](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
+* [Jan 2023: Spatial Knowledge Graphs](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
+* [Jan 2024: NASA MAAP - Multi-mission Algorithm and Analysis Platform](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
+* [Nov 2023: Delivering A Digital-First Public Experience](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
 
 [October 2023](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
 
