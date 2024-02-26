@@ -20,12 +20,9 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 * [Jan 2023: Spatial Knowledge Graphs](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
 * [Jan 2024: NASA MAAP - Multi-mission Algorithm and Analysis Platform](https://github.com/GSA/gtcop-wiki/wiki/January-2024-NASA-MAAP-%E2%80%90-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform)
 * [Nov 2023: Delivering A Digital-First Public Experience](https://github.com/GSA/gtcop-wiki/wiki/November-2023:-Delivering-A-Digital%E2%80%90First-Public-Experience)
-
-[October 2023](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
-
-[September 2023](https://github.com/GSA/gtcop-wiki/wiki/September-2023:-Geospatial-at-State-Department)
-
-[August 2023](https://github.com/GSA/gtcop-wiki/wiki/August-2023:-SpatioTemporal-Asset-Catalog)
+* [Oct 2023: eoAPI - Earth Observation Data at Scale - Open-Source & Deployed in Minutes](https://github.com/GSA/gtcop-wiki/wiki/October-2023-eoAPI-%E2%80%90-Earth-Observation-Data-at-Scale-%E2%80%90-Open%E2%80%90Source-&-Deployed-in-Minutes)
+* [Sep 2023: US State Department](https://github.com/GSA/gtcop-wiki/wiki/September-2023:-Geospatial-at-State-Department)
+* [Aug 2023: An introduction to the SpatioTemporal Asset Catalog (STAC)](https://github.com/GSA/gtcop-wiki/wiki/August-2023:-SpatioTemporal-Asset-Catalog)
 
 ## Join
 Receive updates and more information on joining the GtCoP by filling out this [interest form](https://touchpoints.app.cloud.gov/touchpoints/119b1515/submit).
