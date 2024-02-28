@@ -3,7 +3,7 @@
 
 _Tuesday, January 9th, 2024 12:00 PM – 1 PM ET_
 
-**Video: [Link To Recording](https://drive.google.com/file/d/1x8RmTeMlwenMprn4n-KVdE781r_Ks2mA/view)**
+**[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EW8CrVUq60dEgG8PJx84lCoBRlToIgf3iP46AzOp-YiH4Q?e=owhhuN)**
 
 The **Multi‐mission Algorithm and Analysis Platform (MAAP)** is a collaborative effort between NASA and European Space Agency (ESA) to support above ground biomass research. MAAP brings together relevant data, algorithms and computing capabilities in a common cloud environment to address the challenges of sharing and processing data from field, airborne and satellite measurements. MAAP was publicly released in October 2021, providing computing capabilities co-located with the data, a collaborative coding and analysis environment, and a set of interoperable tools and algorithms developed to support the estimation and visualization of global above-ground biomass, using data from NASA’s Global Ecosystem Dynamics Investigation (GEDI) mission and the Ice, Cloud, and Land Elevation Satellite-2 (ICESat-2) in conjunction with data from ESA’s AfriSAR mission. MAAP has allowed scientists from both North America and Europe to collaborate on the generation and analysis/visualization of data derived from multiple, discipline-adjacent missions in an open, collaborative environment that has reached beyond traditional scientific investigation.
 
