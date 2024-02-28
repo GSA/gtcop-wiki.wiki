@@ -2,10 +2,7 @@
 
 **_Tuesday, February 27th 12:00 PM – 1 PM ET_**
 
-Join on your computer, mobile app or room device:
-[Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
-
-Link to Video: video to be shared after the event. 
+https://drive.google.com/file/d/1a66Srm-FqG_4__UZtFlirEvcQ4pbzPaO/view?usp=sharing Link to Video 
 
 The presentation will offer a detailed overview of Cloud-Native Geospatial computing, which involves using cloud computing to enhance the scalability and resilience of applications dealing with geospatial data. It will delve into the fundamental design principles that underpin Cloud-Native Geospatial solutions, and include information on the open-source ecosystems and open standards pivotal to the development of Cloud-Native Geospatial systems.
 Specifically, we will delve into explanations of components for discovery (STAC) and data access protocols (cloud-native formats), and approaches for developing cloud-based workflows and tracking data provenance. Attendees should expect to get a clear understanding of how Cloud-Native Geospatial computing operates, the benefits it offers, and the tools that are available to them.
