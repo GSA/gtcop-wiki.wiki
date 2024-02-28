@@ -2,7 +2,7 @@
 
 _Tuesday, October 24th, 2023 12:00 PM – 1 PM ET_
 
-**Video: [Link To Recording](https://drive.google.com/file/d/1Jb26l9Fd3_vV2dOcwxJOx4prgo1VERfW/view?usp=sharing)**
+**[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/ERNn56_LLL9Dlm8i3nBh-L8BRbCUi4fubzZiq1n3tOK6Ug?e=YEWbrv)**
 
 In an era where quick, scalable access to Earth observation data is increasingly critical, **eoAPI is a comprehensive solution that integrates crucial open-source components to manage and serve such data efficiently. This presentation aims to unravel the power and flexibility of eoAPI as the connective tissue that brings together a suite of specialized open-source tools:
 **pgSTAC**: An optimized Postgres schema designed to index and search large-scale STAC collections, enabling efficient cataloging of cloud data.
