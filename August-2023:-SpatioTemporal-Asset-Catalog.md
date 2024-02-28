@@ -2,7 +2,7 @@
 
 _Tuesday, August 22nd, 2023 12:00 PM – 1 PM ET_
 
-**Video: [Link to Recording](https://drive.google.com/file/d/1H7bDIH0NL5IIyHIq0iyKZ5eV-6oyj7TK/view?usp=drive_link)**
+**[Link to Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EclLTntbPNVEqkjH3oOMf4wBa542EI_4yhbbuiVB9pwA5w?e=c85enD)**
 
 The **SpatioTemporal Asset Catalog (STAC)** specification provides a common language for earth observation (EO) data. STAC is used to power data discovery, visualization, train ML models, and perform Earth data science. By putting data into STAC, we can dynamically select parts of large catalogs of data, combine them together, and derive insights in multiple ways.
 
