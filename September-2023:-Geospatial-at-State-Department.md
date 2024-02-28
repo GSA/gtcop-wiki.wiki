@@ -2,7 +2,7 @@
 
 _Tuesday, September 26th, 2023 12:00 PM – 1 PM ET_
 
-**Video: [Link to Recording](https://drive.google.com/file/d/1akIdXsLGU9j7rPZpnxjvr_FEw6M9jQYK/view?usp=drive_link )**
+**[Link to Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EXY83R30bnZCsVL3lE7ftUQBimP6f0rsQXFHnLkVJcDsVg?e=egwUB2)**
 
 
 **Agenda:**
