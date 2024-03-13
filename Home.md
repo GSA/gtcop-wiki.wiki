@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* Mar 2024
+* [Mar 2024: Developing an Inter‐Agency National Elevation Data Ecosystem Using Data Mesh](https://github.com/GSA/gtcop-wiki/wiki/March-2024-Developing-an-Inter%E2%80%90Agency-National-Elevation-Data-Ecosystem-Using-Data-Mesh)
 * Apr 2024
 * May 2024
 
