@@ -1,24 +1,17 @@
-**Mar 2024: Developing an Inter-Agency National Elevation Data Ecosystem Using Data Mesh Principles**
+**Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS**
 
-**_Tuesday, March 26th 12:00 PM – 1 PM ET_**
+**_Tuesday, April 23rd 12:00 PM – 1 PM ET_**
 
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
 Link to Video: video to be shared after the event. 
 
-GSA Centers of Excellence is working with USGS National Geospatial Program and the National 3D Elevation Program community to realize the objective outlined in the [National Geospatial Advisory Council (NGAC) FY2023 Report](https://www.fgdc.gov/ngac/meetings/june-2023/ngac-assessment-of-the-3d-elevation-program-june.pdf), for “a 3DEP Data Ecosystem to govern and connect elevation resources owned and managed by multiple agencies under a single user interface”.  
-
-Together we are exploring how data mesh principles and cloud native geospatial elements can be used to develop a scalable and open data environment that interconnects multiple agency data domains.
-
-The definition of a data mesh varies, but can be understood as a technology framework that allows for the shared distribution of data among a set of organizations, while enabling governance, security, visualization, scalability, cataloging/discoverability, and data analytics functions – but all with decentralized ownership of the data. Individual organizations maintain control over where their data is stored, how shared data is accessed, by whom, and in what formats.
-
-This presentation builds on prior GTCoP events that have highlighted Spatio-Temporal Asset Catalog (STAC), Cloud Optimized Point Cloud (COPC), and Cloud Native Open Geospatial data workflows.
-
+In this presentation, I will discuss a short history of web mapping products within the National Park Service and why we made the decision to use Maplibre GL JS for its next web mapping platform. I will go into detail on how we are implementing a plugin-based solution that will allow us to contribute our advances back to the open-source community and other government agencies. I will also cover the advantages of using an open-source platform to create dynamic and interactive maps that will provide information and engage visitors.
 
 **Speaker(s):**
 
-**Derek Masaki** is a Director of Cloud Adoption with GSA Technology Transformation Services, Centers of Excellence. Prior to his GSA service, Derek was the Systems Development Chief at the USGS National Geospatial Technical Operation Center (NGTOC) supporting the National Geospatial Program. His development teams were responsible for the tools, services, applications and data behind the US National Hydrography Dataset (NHD), National Elevation Program(3DEP), US Topographic Maps, and the National Map Viewer.
+**James McAndrew** is a GIS Developer working as a Research Associate with Colorado State University and the National Park Service for over ten years. During this time, he has been dedicated to creating and delivering engaging user experiences through innovative web mapping solutions using open-source tools and open data. His focus has been on the data flow process, from data collection, through processing, to display and distribution. He has implemented various technologies, including OpenStreetMap’s data collection platform, Apache Airflow with GDAL and PostGIS processing, and Leaflet along with Maplibre GL JS for data visualization. James has a BS in Information Science from Drexel University and an MSGIS from the University of Denver.
 
 
 Join on your computer, mobile app or room device:
