@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [Mar 2024: Developing an Inter‐Agency National Elevation Data Ecosystem Using Data Mesh](https://github.com/GSA/gtcop-wiki/wiki/March-2024-Developing-an-Inter%E2%80%90Agency-National-Elevation-Data-Ecosystem-Using-Data-Mesh)
-* Apr 2024
+* [Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS](https://github.com/GSA/gtcop-wiki/wiki/April-2024:-Building-the-next-generation-of-web-mapping-tools-in-the-National-Park-Service-using-Maplibre-GL-JS)
 * May 2024
 
 ## Past Events
