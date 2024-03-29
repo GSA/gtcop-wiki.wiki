@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS](https://github.com/GSA/gtcop-wiki/wiki/April-2024:-Building-the-next-generation-of-web-mapping-tools-in-the-National-Park-Service-using-Maplibre-GL-JS)
-* [May 2024]()
+* [May 2024: Use of the Pangeo Platform at USGS](https://github.com/GSA/gtcop-wiki/wiki/May-2024:-Use-of-the-Pangeo-Platform-at-USGS)
 * June 2024
 
 ## Past Events
