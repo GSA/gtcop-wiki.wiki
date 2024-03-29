@@ -2,10 +2,7 @@
 
 **_Tuesday, March 26th 12:00 PM – 1 PM ET_**
 
-Join on your computer, mobile app or room device:
-[Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
-
-Link to Video: video to be shared after the event. 
+[Link to Video](https://omnifed.sharepoint.com/:v:/s/gtcop/EbVRA2-dyP1EmQzROWxxC3QBsTfKv2HRZzl95LAkRx_0kQ?e=49jb0J&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) 
 
 GSA Centers of Excellence is working with USGS National Geospatial Program and the National 3D Elevation Program community to realize the objective outlined in the [National Geospatial Advisory Council (NGAC) FY2023 Report](https://www.fgdc.gov/ngac/meetings/june-2023/ngac-assessment-of-the-3d-elevation-program-june.pdf), for “a 3DEP Data Ecosystem to govern and connect elevation resources owned and managed by multiple agencies under a single user interface”.  
 
