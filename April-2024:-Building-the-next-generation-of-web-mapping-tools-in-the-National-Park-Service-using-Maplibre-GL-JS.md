@@ -5,7 +5,7 @@
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
-Link to Video: video to be shared after the event. 
+[Link to Video](https://omnifed.sharepoint.com/:v:/s/gtcop/EfH-mayZNaBOi4lKdG6itc8B-veFUgtPFl3MBvssNFphKw?e=Sdx6QC) 
 
 In this presentation, I will discuss a short history of web mapping products within the National Park Service and why we made the decision to use Maplibre GL JS for its next web mapping platform. I will go into detail on how we are implementing a plugin-based solution that will allow us to contribute our advances back to the open-source community and other government agencies. I will also cover the advantages of using an open-source platform to create dynamic and interactive maps that will provide information and engage visitors.
 
