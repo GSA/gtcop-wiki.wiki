@@ -9,12 +9,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS](https://github.com/GSA/gtcop-wiki/wiki/April-2024:-Building-the-next-generation-of-web-mapping-tools-in-the-National-Park-Service-using-Maplibre-GL-JS)
 * [May 2024: Use of the Pangeo Platform at USGS](https://github.com/GSA/gtcop-wiki/wiki/May-2024:-Use-of-the-Pangeo-Platform-at-USGS)
 * June 2024
+* July 2024
 
 ## Past Events
 
+* [Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS](https://github.com/GSA/gtcop-wiki/wiki/April-2024:-Building-the-next-generation-of-web-mapping-tools-in-the-National-Park-Service-using-Maplibre-GL-JS)
 * [Mar 2024: Developing an Inter‐Agency National Elevation Data Ecosystem Using Data Mesh](https://github.com/GSA/gtcop-wiki/wiki/March-2024-Developing-an-Inter%E2%80%90Agency-National-Elevation-Data-Ecosystem-Using-Data-Mesh)
 * [Feb 2024: An Overview of Cloud-Native Geospatial](https://github.com/GSA/gtcop-wiki/wiki/February-2024-An-Overview-of-Cloud%E2%80%90Native-Geospatial)
 * [Jan 2023: Spatial Knowledge Graphs](https://github.com/GSA/gtcop-wiki/wiki/January-2024-Spatial-Knowledge-Graphs)
