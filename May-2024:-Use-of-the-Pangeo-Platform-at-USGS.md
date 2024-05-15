@@ -5,7 +5,9 @@
 Join on your computer, mobile app or room device:
 [Zoom Link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
-Link to Video: video to be shared after the event. 
+* [Link to Video](https://omnifed.sharepoint.com/:v:/s/gtcop/EdMAgMNwAl1JpvsTdKAXYRwB7UJd3K6_i_xJ9eleyAapbg?e=2L0r8N)
+* [Slides to slides](https://omnifed.sharepoint.com/:b:/s/gtcop/EUDnzyIySM9EgcjxL-D5Fv4BlRZNrS7rij0UPMrY1IlNxg?e=wULNVc)
+
 
 Pangeo is a community and a platform for scalable, flexible, open-source geoscience.   I will give an overview of Pangeo, discuss commonly-used components such as Xarray, Dask, Holoviz, Zarr, Rechunker and Kerchunk were used to solve big data challenges on the HyTEST project at USGS.  
 
