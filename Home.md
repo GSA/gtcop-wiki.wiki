@@ -9,11 +9,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* June 2024
+
 * July 2024
+* August 2024
+* September 2024
+* October 2024
 
 ## Past Events
 
+* June 2024: canceled
 * [May 2024: Use of the Pangeo Platform at USGS](https://github.com/GSA/gtcop-wiki/wiki/May-2024:-Use-of-the-Pangeo-Platform-at-USGS)
 * [Apr 2024: Building the next generation of web mapping tools in the National Park Service using Maplibre GL JS](https://github.com/GSA/gtcop-wiki/wiki/April-2024:-Building-the-next-generation-of-web-mapping-tools-in-the-National-Park-Service-using-Maplibre-GL-JS)
 * [Mar 2024: Developing an Inter‐Agency National Elevation Data Ecosystem Using Data Mesh](https://github.com/GSA/gtcop-wiki/wiki/March-2024-Developing-an-Inter%E2%80%90Agency-National-Elevation-Data-Ecosystem-Using-Data-Mesh)
