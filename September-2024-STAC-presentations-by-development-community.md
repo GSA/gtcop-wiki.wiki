@@ -7,13 +7,21 @@ _Tuesday, September 24th, 2024 12:00 PM – 1 PM ET_
 
 Short description.
 
-Link: [MAAP](https://earthdata.nasa.gov/esds/maap)
+Links: 
+* [SpatioTemporal Asset Catalog community site](https://stacspec.org/en/)
+
 
  
 
 **Speakers:**
 
+Howard Butler
 
+Chris Holmes
+
+**Matt Hanson** is the Geospatial Engineering Lead at Element 84. Matt has had a keen passion in the imaging sciences nearly his whole life. From yearbook photographer to photographic and imaging science at Rochester Institute of Technology (RIT), Matt has worked as a remote sensing data scientist and software developer for over 25 years. In the last several years, he has been a key contributor to the STAC specification and the development of the open-source ecosystem for cloud-native geospatial. A very active member of the community, Matt can be seen regularly at open-source and earth observation conferences and community events.
+
+**Aimee Barciauskas** is a data engineer at Development Seed. She works NASA’s IMPACT to make Earth Observation data cloud-friendly. She has made significant contributions to NASA’s [Multi-Mission Algorithm and Analysis Platform](https://www.earthdata.nasa.gov/esds/maap), [the Visualization, Exploration, and Data Analysis (VEDA) Project](https://www.earthdata.nasa.gov/esds/veda), is on the steering committee of the [Pangeo](https://pangeo.io/) project, a member of NOAA's Data Access and Archive Requirements Working Group and is a chair of the [Earth Systems Information Partners (ESIP) Cloud Computing Cluster](https://wiki.esipfed.org/Cloud_Computing). 
 
 
 
