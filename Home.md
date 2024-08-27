@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* September 2024
+* [September 2024](https://github.com/GSA/gtcop-wiki/wiki/September-2024-STAC-presentations-by-development-community)
 * October 2024
 * November 2024
 * December 2024
