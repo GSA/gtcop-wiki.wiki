@@ -3,7 +3,7 @@
 
 _Tuesday, September 24th, 2024 12:00 PM – 1 PM ET_
 
-* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EdXUgIsFjmFIl8ioi1SPmPwBhiiQ5fDj__4bJMU4XrMVfw?e=UE3j6C)
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EdXUgIsFjmFIl8ioi1SPmPwBhiiQ5fDj__4bJMU4XrMVfw?e=UE3j6C)**
 
 Short description.
 
