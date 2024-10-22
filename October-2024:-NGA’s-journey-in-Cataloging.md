@@ -2,7 +2,7 @@
 
 _Tuesday, October 22nd, 2024 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording: shared after event**
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EbGP_uUucadPkGUQqZ3un2wBAcHeHlE_RyPk7QTcp7rCpA?e=bmVItb)**
 
 Discussion on where we started, and where we are going with respect to finding and managing spatial content.  Will discuss challenges faced along the way and how we overcame them or are still wrestling with them.
 
