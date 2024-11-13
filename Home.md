@@ -17,8 +17,8 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Past Events
 
-* [October 2024](https://github.com/GSA/gtcop-wiki/wiki/October-2024:-NGA%E2%80%99s-journey-in-Cataloging)
-* [September 2024](https://github.com/GSA/gtcop-wiki/wiki/September-2024-STAC-presentations-by-development-community)
+* [October 2024: NGA’s journey in Cataloging](https://github.com/GSA/gtcop-wiki/wiki/October-2024:-NGA%E2%80%99s-journey-in-Cataloging)
+* [September 2024: STAC presentations by development community, featuring Matt Hanson](https://github.com/GSA/gtcop-wiki/wiki/September-2024-STAC-presentations-by-development-community)
 * August 2024: Lean Coffee (no recording)
 * July 2024: cancelled
 * June 2024: cancelled
