@@ -1,4 +1,4 @@
-**December 2024: STAC at NASA**
+**January 2025: STAC at USGS's EROS**
 
 _Tuesday, January 28th, 2024 12:00 PM – 1 PM ET_
 
