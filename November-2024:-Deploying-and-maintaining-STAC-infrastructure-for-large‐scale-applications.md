@@ -2,7 +2,7 @@
 
 _Tuesday, November 19th, 2024 12:00 PM – 1 PM ET_
 
-* **[Link To Video Recording](https://omnifed.sharepoint.us/:v:/s/gtcop/ET_8Dq6EbkRGsowaJ_l94pcBGxR3RppwBGMms4-mfa4lEw?e=dVNJgS)** 
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/ER_0GFuIWW1Ag_LFp7fMhHMBo-RGmHEhtQwdsaE8oOJ8oQ?e=pzJkTk)** 
 * **[Link to Presentation](https://developmentseed.org/gsa-gtcop-202411/)** 
 
 As geospatial data volume grows, organizations face increasing challenges in managing and serving their data effectively. The SpatioTemporal Asset Catalog (STAC) and STAC API specifications have emerged as community-driven standards that data providers, application developers, and users can all build against.
