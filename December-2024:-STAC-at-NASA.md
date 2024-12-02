@@ -20,7 +20,7 @@ Links:
 **Hook Hua (JPL)** is the architect for the MAAP where he has helped to define the approach for a joint ESA-NASA cloud-native approach enabling algorithm development methodologies that facilitate more rapid iteration towards data product generation and to large-scale data processing and analysis. Hook is also the science data system architect for other NASA missions such as NASA-ISRO Synthetic Aperture Radar (NISAR) mission, Surface Water and Ocean Topography (SWOT) mission, and the upcoming Surface Biology Geology (SBG) mission. He has been Principal Investigator of several projects innovating on large-scale systems supporting Earth science data processing and analysis systems across hybrid and multi-cloud environments. He has also been actively involved in NASA working groups and studies on managed services for Earth science data processing systems.
 
 Join on your computer, mobile app or room device:
-[Google Meet Link](https://meet.google.com/hcn-jssu-bzp?authuser=0&hs=122)
+[Zoom meeting link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
 Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
 [Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
