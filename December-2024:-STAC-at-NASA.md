@@ -22,9 +22,6 @@ Links:
 Join on your computer, mobile app or room device:
 [Zoom meeting link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
 
-Or join by phone: ‪(US) +1 657-845-9666‬ PIN: ‪935 380 189‬#
-[Phone](https://tel.meet/hcn-jssu-bzp?pin=8891401669038)
-
 **Join The Geospatial Technologies Community of Practice**
 
 Receive updates and more information on joining the GtCoP by filling out this [interest form](https://touchpoints.app.cloud.gov/touchpoints/119b1515/submit)
