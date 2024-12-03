@@ -1,4 +1,4 @@
-**December 2024: STAC at NASA**
+**December 2024: STAC at NASA’s Multi‐mission Algorithm and Analysis Platform (MAAP)**
 
 _Tuesday, December 3rd, 2024 12:00 PM – 1 PM ET_
 
