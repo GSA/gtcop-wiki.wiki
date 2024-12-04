@@ -1,6 +1,6 @@
 **January 2025: STAC at USGS's EROS**
 
-_Tuesday, January 28th, 2024 12:00 PM – 1 PM ET_
+_Tuesday, January 28th, 2025 12:00 PM – 1 PM ET_
 
 * **Link To Video Recording: to be shared after the event** 
 * **Link to Presentation: to be shared after the event** 
