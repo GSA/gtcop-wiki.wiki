@@ -9,14 +9,12 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-
-
-* [December 2024: STAC at NASA’s Multi‐mission Algorithm and Analysis Platform (MAAP)](https://github.com/GSA/gtcop-wiki/wiki/December-2024:-STAC-at-NASA)
 * [January 2025: STAC at USGS's EROS](https://github.com/GSA/gtcop-wiki/wiki/January-2025:-STAC-at-USGS's-EROS)
 * [February 2025: STAC at Army Corps of Engineers](https://github.com/GSA/gtcop-wiki/wiki/February-2025:-STAC-at-Army-Corps-of-Engineers)
 
 ## Past Events
 
+* [December 2024: STAC at NASA’s Multi‐mission Algorithm and Analysis Platform (MAAP)](https://github.com/GSA/gtcop-wiki/wiki/December-2024:-STAC-at-NASA%E2%80%99s-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform-(MAAP))
 * [November 2024: Deploying and maintaining STAC infrastructure for large-scale applications](https://github.com/GSA/gtcop-wiki/wiki/November-2024:-Deploying-and-maintaining-STAC-infrastructure-for-large%E2%80%90scale-applications)
 * [October 2024: NGA’s journey in Cataloging](https://github.com/GSA/gtcop-wiki/wiki/October-2024:-NGA%E2%80%99s-journey-in-Cataloging)
 * [September 2024: STAC presentations by development community, featuring Matt Hanson](https://github.com/GSA/gtcop-wiki/wiki/September-2024-STAC-presentations-by-development-community)
