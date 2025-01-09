@@ -1,11 +1,9 @@
-**February 2025: STAC at Army Corps of Engineers**
+**February 2025: STAC Implementation Challenges in Security Focused Environments**
 
 _Tuesday, February 25th, 2025 12:00 PM – 1 PM ET_
 
 * **Link To Video Recording: to be shared after the event** 
 * **Link to Presentation: to be shared after the event** 
-
-**STAC Implementation Challenges in Security Focused Environments**
 
 US Army Corps of Engineers (USACE) CRREL develops and manages the [GRiD](https://grid.nga.mil/) data management system for NGA and other government partners with its focus on archive, transmission, and access to geospatial content focused, but not exclusively, on elevation content for the Department of Defense (DoD) and intelligence community. While GRiD’s deployment pre-dates the development of STAC, the program has adapted its interfaces to support querying though STAC API, with the complication of requiring delivery in controlled access environments on multiple security domains. We will discuss the challenges we have encountered deploying STAC capabilities to our users in our somewhat harsh network operations environment, discuss how to participate in the STAC community through open source software and extensions, and look to the future for things such as STAC/GeoParquet in situations where data scale simply overwhelms the limitations of communication through JSON-based documents.
 
