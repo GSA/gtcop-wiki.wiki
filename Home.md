@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [January 2025: STAC at USGS's EROS](https://github.com/GSA/gtcop-wiki/wiki/January-2025:-STAC-at-USGS's-EROS)
-* [February 2025: STAC at Army Corps of Engineers](https://github.com/GSA/gtcop-wiki/wiki/February-2025:-STAC-at-Army-Corps-of-Engineers)
+* [February 2025: STAC Implementation Challenges in Security Focused Environments](https://github.com/GSA/gtcop-wiki/wiki/February-2025:-STAC-Implementation-Challenges-in-Security-Focused-Environments)
 * [March 2025: TBD](https://github.com/GSA/gtcop-wiki/wiki/March-2025:)  
 * [April 2025: TBD](https://github.com/GSA/gtcop-wiki/wiki/April-2025:) 
 
