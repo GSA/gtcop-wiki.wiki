@@ -16,7 +16,7 @@ Links:
 
 * **Tom Sohre** is the Data Center and Services Branch Chief at USGS Earth Resources Observation and Science Center. Tom is responsible for the USGS Earth Resource Observation and Science (EROS) Center Information Technology (IT) resources and infrastructure. Tom has over 25 years of experience managing land remote sensing data systems in support of U.S. Federal agencies and the international science community. 
 
-* **Robert Djurasaj** is the Cloud Architect and DevOps Lead at USGS National Geospatial Operations Center (NGTOC). Robert is responsible for the cloud infrastructure and systems that support the National Geospatial Program mission.
+* **Robert Djurasaj** is the DevOps Lead and Cloud Architect at the National Geospatial Technical Operations Center (NGTOC). He has led the cloud migration and modernization of major, mission-critical applications and workflows at NGTOC. Additionally, Robert is involved in the Equipment Development Grade Evaluation (EDGE) program and has over 20 years of experience in architecting and delivering sophisticated software solutions. He currently serves as a trusted partner for the Cloud Hosting Systems (CHS) platform provider at the USGS.
 
 * **Tom Maiersperger** is the Product Manager within the Landsat Data Processing and Archive System at the USGS Earth Resources Observation and Science (EROS) Center. Tom has 30 years of experience originating in academic remote sensing research and more recently focused on scientific data management and publishing in support of US federal satellite missions. 
 
