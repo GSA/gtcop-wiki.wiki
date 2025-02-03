@@ -9,13 +9,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [January 2025: STAC at USGS's Geospatial Directorate](https://github.com/GSA/gtcop-wiki/wiki/January-2025:-STAC-at-USGS's-Geospatial-Directorate)
 * [February 2025: STAC Implementation Challenges in Security Focused Environments](https://github.com/GSA/gtcop-wiki/wiki/February-2025:-STAC-Implementation-Challenges-in-Security-Focused-Environments)
 * [March 2025: TBD](https://github.com/GSA/gtcop-wiki/wiki/March-2025:)  
 * [April 2025: TBD](https://github.com/GSA/gtcop-wiki/wiki/April-2025:) 
 
 ## Past Events
 
+* [January 2025: STAC at USGS's Geospatial Directorate](https://github.com/GSA/gtcop-wiki/wiki/January-2025:-STAC-at-USGS's-Geospatial-Directorate)
 * [December 2024: STAC at NASA’s Multi‐mission Algorithm and Analysis Platform (MAAP)](https://github.com/GSA/gtcop-wiki/wiki/December-2024:-STAC-at-NASA%E2%80%99s-Multi%E2%80%90mission-Algorithm-and-Analysis-Platform-(MAAP))
 * [November 2024: Deploying and maintaining STAC infrastructure for large-scale applications](https://github.com/GSA/gtcop-wiki/wiki/November-2024:-Deploying-and-maintaining-STAC-infrastructure-for-large%E2%80%90scale-applications)
 * [October 2024: NGA’s journey in Cataloging](https://github.com/GSA/gtcop-wiki/wiki/October-2024:-NGA%E2%80%99s-journey-in-Cataloging)
