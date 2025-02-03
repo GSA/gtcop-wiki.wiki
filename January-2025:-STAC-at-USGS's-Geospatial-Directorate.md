@@ -2,8 +2,8 @@
 
 _Tuesday, January 28th, 2025 12:00 PM – 1 PM ET_
 
-* **[Link To Video Recording: to be shared after the event](https://omnifed.sharepoint.com/:v:/s/gtcop/ESFRF7TLsoNJiKE_LcENZCABM33Tt-kJXrbSyUKs-bwwdw?e=ykWWtY)** 
-* **Link to Presentation: to be shared after the event** 
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/ESFRF7TLsoNJiKE_LcENZCABM33Tt-kJXrbSyUKs-bwwdw?e=ykWWtY)** 
+* **[Link to Presentation](https://omnifed.sharepoint.com/:p:/s/gtcop/EQSnINKwbDBBomhoPYbHDgUBvryJnPQlxNFG8HQfOy_gbA?e=L9SJqO)** 
 
 The U.S. Geological Survey National Geospatial Directorate (NGD) provides trusted geospatial products, services, and science for the Nation. The NGD comprises two geospatial centers of excellence: the Earth Resources Observation and Science Center (EROS) and the National Geospatial Technical Operations Center (NGTOC).
 
