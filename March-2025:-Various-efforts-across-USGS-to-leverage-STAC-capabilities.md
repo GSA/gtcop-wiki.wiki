@@ -2,8 +2,7 @@
 
 _Tuesday, March 25th, 2024 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording: to be shared after the event** 
-* **Link to Presentation: to be shared after the event** 
+* **[Link To Video Recording](https://omnifed.sharepoint.com/:v:/s/gtcop/EcXSnCraoDRPu0ntfDAqLbUBBL-RnNmDWAhn2r_ATPn6yA?e=bbBFe3)** 
 
 The USGS Water Mission Area (WMA) has built a STAC catalog of analysis-ready cloud-optimized (ARCO) data as part of an effort to reduce the time, expertise, computing resources required to find, use, and share geospatial information used for WMA modeling work. This catalog is served publicly via pygeoapi. This work is being carried out in part to replace an old, custom-built platform called the Geo Data Portal (GDP) which was used by modelers for data access, subsetting, and aggregation.
 
