@@ -9,12 +9,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [April 2025: TBD](https://github.com/GSA/gtcop-wiki/wiki/April-2025:) 
-* May 2025
-* June 2025
+* [June 2025](https://github.com/GSA/gtcop-wiki/wiki/April-2025:-GeoParquet,-Iceberg-and-Cloud%E2%80%90Native-Spatial-Data-Infrastructures)
+* July 2025
+* August 2025
+* September 2025
 
 ## Past Events
 
+* May 2025: cancelled
+* April 2025: Lean Coffee 
 * [March 2025: Various efforts across USGS to leverage STAC capabilities](https://github.com/GSA/gtcop-wiki/wiki/March-2025:-Various-efforts-across-USGS-to-leverage-STAC-capabilities)  
 * [February 2025: STAC Implementation Challenges in Security Focused Environments](https://github.com/GSA/gtcop-wiki/wiki/February-2025:-STAC-Implementation-Challenges-in-Security-Focused-Environments)
 * [January 2025: STAC at USGS's Geospatial Directorate](https://github.com/GSA/gtcop-wiki/wiki/January-2025:-STAC-at-USGS's-Geospatial-Directorate)
