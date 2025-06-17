@@ -15,7 +15,7 @@ Related links:
 * https://developmentseed.org/obstore/latest/
 * https://guide.cloudnativegeo.org/  
 * [Kyle's deck on GeoParquet](https://docs.google.com/presentation/d/18-UL4EY7jmuYzDSv_f1HVNTUZ67_qnHiIOceNZzbpVo/edit?slide=id.g78c555411b_0_20#slide=id.g78c555411b_0_20)
-
+* [Chris's Deck on IceBerg, etc](https://docs.google.com/presentation/d/1IILTbpCAr4TLxp7hkwAG4jo9s-j2tZ6u3BX81JaCZ-w/edit?slide=id.p#slide=id.p)
 
 Links: 
 * [SpatioTemporal Asset Catalog community site](https://stacspec.org/en/)
