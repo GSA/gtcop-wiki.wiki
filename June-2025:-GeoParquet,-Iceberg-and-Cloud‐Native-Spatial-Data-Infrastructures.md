@@ -14,6 +14,7 @@ GeoParquet is a geospatial vector format released a couple years ago, adding spa
 Related links: 
 * https://developmentseed.org/obstore/latest/
 * https://guide.cloudnativegeo.org/  
+* [Kyle's deck on GeoParquet](https://docs.google.com/presentation/d/18-UL4EY7jmuYzDSv_f1HVNTUZ67_qnHiIOceNZzbpVo/edit?slide=id.g78c555411b_0_20#slide=id.g78c555411b_0_20)
 
 
 Links: 
