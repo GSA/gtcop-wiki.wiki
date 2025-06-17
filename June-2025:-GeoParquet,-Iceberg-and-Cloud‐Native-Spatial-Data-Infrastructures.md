@@ -11,6 +11,10 @@ GeoParquet is a geospatial vector format released a couple years ago, adding spa
 * Iceberg, an 'open table format' that builds on Parquet to provide ACID transactions and optimized partitions, and which recently started supporting geospatial types.
 * Cloud-Native SDI, some high level thoughts on how to use these new Cloud Native Geo technologies to achieve the core goals of Spatial Data Infrastructures in an easier and more scalable way.
 
+Related links: 
+* https://developmentseed.org/obstore/latest/
+
+
 Links: 
 * [SpatioTemporal Asset Catalog community site](https://stacspec.org/en/)
 
