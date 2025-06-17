@@ -13,6 +13,7 @@ GeoParquet is a geospatial vector format released a couple years ago, adding spa
 
 Related links: 
 * https://developmentseed.org/obstore/latest/
+* https://guide.cloudnativegeo.org/  
 
 
 Links: 
