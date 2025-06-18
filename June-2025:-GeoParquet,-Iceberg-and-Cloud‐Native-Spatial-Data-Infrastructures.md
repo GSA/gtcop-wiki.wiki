@@ -2,7 +2,7 @@
 
 _Tuesday, June 17th, 2025 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording: to be shared after the event** 
+* [**Link To Video Recording**](https://youtu.be/LWBMKx9Z-eM) 
 * [**Kyle's deck on GeoParquet**](https://docs.google.com/presentation/d/18-UL4EY7jmuYzDSv_f1HVNTUZ67_qnHiIOceNZzbpVo/edit?slide=id.g78c555411b_0_20#slide=id.g78c555411b_0_20)
 * [**Chris's Deck on IceBerg**](https://docs.google.com/presentation/d/1IILTbpCAr4TLxp7hkwAG4jo9s-j2tZ6u3BX81JaCZ-w/edit?slide=id.p#slide=id.p)
 
