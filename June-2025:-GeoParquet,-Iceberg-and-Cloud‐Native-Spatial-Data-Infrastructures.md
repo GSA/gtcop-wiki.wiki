@@ -3,7 +3,8 @@
 _Tuesday, June 17th, 2025 12:00 PM – 1 PM ET_
 
 * **Link To Video Recording: to be shared after the event** 
-* **Link to Presentation: to be shared after the event** 
+* [**Kyle's deck on GeoParquet**](https://docs.google.com/presentation/d/18-UL4EY7jmuYzDSv_f1HVNTUZ67_qnHiIOceNZzbpVo/edit?slide=id.g78c555411b_0_20#slide=id.g78c555411b_0_20)
+* [**Chris's Deck on IceBerg**](https://docs.google.com/presentation/d/1IILTbpCAr4TLxp7hkwAG4jo9s-j2tZ6u3BX81JaCZ-w/edit?slide=id.p#slide=id.p)
 
 GeoParquet is a geospatial vector format released a couple years ago, adding spatial extensions to the great Parquet format, that is used extensively in data science and with cloud data warehouses like BigQuery and Snowflake. This talk will go into the details of the format, its advantages, and how to use it well. The talk will also give a high level overview of a few other topics. These will include: 
 
@@ -14,8 +15,7 @@ GeoParquet is a geospatial vector format released a couple years ago, adding spa
 Related links: 
 * https://developmentseed.org/obstore/latest/
 * https://guide.cloudnativegeo.org/  
-* [Kyle's deck on GeoParquet](https://docs.google.com/presentation/d/18-UL4EY7jmuYzDSv_f1HVNTUZ67_qnHiIOceNZzbpVo/edit?slide=id.g78c555411b_0_20#slide=id.g78c555411b_0_20)
-* [Chris's Deck on IceBerg, etc](https://docs.google.com/presentation/d/1IILTbpCAr4TLxp7hkwAG4jo9s-j2tZ6u3BX81JaCZ-w/edit?slide=id.p#slide=id.p)
+
 
 Links: 
 * [SpatioTemporal Asset Catalog community site](https://stacspec.org/en/)
