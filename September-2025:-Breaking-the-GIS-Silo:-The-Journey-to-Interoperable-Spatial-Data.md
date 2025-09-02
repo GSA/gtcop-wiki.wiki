@@ -2,7 +2,7 @@
 
 _Tuesday, September 23rd, 2025 12:00 PM – 1 PM ET_
 
-* [**Link To Video Recording**: to be shared after the event
+* **Link To Video Recording**: to be shared after the event
 
 In an AI-driven world, answers are cheap, but the right questions are priceless. Breaking the GIS silo is not just about faster maps, it’s about building interoperable spatial data foundations that allow us to move beyond problem-solving to problem-finding. We will explore how data interoperability unlocks new insights, reduces duplication, and empowers both humans and AI to ask and answer the questions that truly matter, helping you remain relevant in an AI-powered world.
 
