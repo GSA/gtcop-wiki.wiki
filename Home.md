@@ -9,13 +9,19 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [June 2025: GeoParquet, Iceberg and Cloud‐Native Spatial Data Infrastructures](https://github.com/GSA/gtcop-wiki/wiki/June-2025:-GeoParquet,-Iceberg-and-Cloud%E2%80%90Native-Spatial-Data-Infrastructures)
-* July 2025
-* August 2025
-* September 2025
+* [September 2025: Breaking the GIS Silo: The Journey to Interoperable Spatial Data](https://github.com/GSA/gtcop-wiki/wiki/September-2025:-Breaking-the-GIS-Silo:-The-Journey-to-Interoperable-Spatial-Data)
+* October 2025: Stitch3D
+* November 2025: Wherobots
+* December 2025: Iceberg
+* January 2026: Apache Sedona
+* February 2026: Geo AI
+* March 2026: USGS
 
 ## Past Events
 
+* August 2025: Lean Coffee
+* July 2025: cancelled
+* [June 2025: GeoParquet, Iceberg and Cloud‐Native Spatial Data Infrastructures](https://github.com/GSA/gtcop-wiki/wiki/June-2025:-GeoParquet,-Iceberg-and-Cloud%E2%80%90Native-Spatial-Data-Infrastructures)
 * May 2025: cancelled
 * April 2025: Lean Coffee 
 * [March 2025: Various efforts across USGS to leverage STAC capabilities](https://github.com/GSA/gtcop-wiki/wiki/March-2025:-Various-efforts-across-USGS-to-leverage-STAC-capabilities)  
