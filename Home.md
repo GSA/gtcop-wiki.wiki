@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [September 2025: Breaking the GIS Silo: The Journey to Interoperable Spatial Data](https://github.com/GSA/gtcop-wiki/wiki/September-2025:-Breaking-the-GIS-Silo:-The-Journey-to-Interoperable-Spatial-Data)
-* October 2025: Stitch3D
+* [October 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/October-2025:-Stitch3D)
 * November 2025: Wherobots
 * December 2025: Iceberg
 * January 2026: Apache Sedona
