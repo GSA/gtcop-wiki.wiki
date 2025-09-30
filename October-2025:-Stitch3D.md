@@ -11,7 +11,7 @@ Stitch3D is a cloud-native platform that brings geospatial and 3D data together 
 * **Clark Yuan** is the Founder and CEO of Stitch3D. He served seven years on active duty as a U.S. Army Intelligence Officer and four years in the reserves as an Innovation Officer, with overseas assignments including a deployment to Jalalabad, Afghanistan and three tours to South Korea. Clark is a graduate of the U.S. Military Academy at West Point, where he studied Systems Engineering, and he holds graduate degrees in Public and Business Administration from Harvard and MIT, respectively.
 
 Join on your computer, mobile app or room device:
-[Zoom meeting link](https://www.zoomgov.com/j/1606455784?pwd=b212MVF1Mzc1cC91Q21hUUtrYnVjdz09)
+[Zoom meeting link](https://tennessee.zoom.us/j/81702017227)
 
 **Join The Geospatial Technologies Community of Practice**
 
