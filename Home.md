@@ -9,15 +9,17 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [October 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/October-2025:-Stitch3D)
-* November 2025: Wherobots
-* December 2025: Iceberg
-* January 2026: Apache Sedona
-* February 2026: Geo AI
-* March 2026: USGS
+* [December 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/October-2025:-Stitch3D)
+* January 2026: Wherobots
+* February 2026: Iceberg
+* March 2026: Apache Sedona
+* April 2026: Geo AI
+* May 2026: CartoDB
 
 ## Past Events
 
+* November 2025: cancelled for gov't shutdown
+* October 2025: cancelled for gov't shutdown
 * [September 2025: Breaking the GIS Silo: The Journey to Interoperable Spatial Data](https://github.com/GSA/gtcop-wiki/wiki/September-2025:-Breaking-the-GIS-Silo:-The-Journey-to-Interoperable-Spatial-Data)
 * August 2025: Lean Coffee
 * July 2025: cancelled
