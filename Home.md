@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [December 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/October-2025:-Stitch3D)
+* [December 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/December-2025:-Stitch3D)
 * January 2026: Wherobots
 * February 2026: Iceberg
 * March 2026: Apache Sedona
