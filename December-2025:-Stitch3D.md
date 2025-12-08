@@ -1,6 +1,6 @@
-**October 2025: Stitch3D**
+**December 2025: Stitch3D**
 
-_Tuesday, October 21st, 2025 12:00 PM – 1 PM ET_
+_Tuesday, December 9th, 2025 12:00 PM – 1 PM ET_
 
 * **Link To Video Recording**: to be shared after the event
 
