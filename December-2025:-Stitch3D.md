@@ -2,7 +2,7 @@
 
 _Tuesday, December 9th, 2025 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: to be shared after the event
+* [**Link To Video Recording**](https://youtu.be/4j48aOAl4gE)
 
 Stitch3D is a cloud-native platform that brings geospatial and 3D data together in a unified browser-based hub. Users can easily host, manage, analyze, and collaborate on datasets such as LiDAR and photogrammetry point clouds, DEM and orthomosaic rasters, as well as shapefiles, vector data, and more. Stitch3D also introduces the industry’s first multiplayer 2D/3D web viewer, enabling teams and clients to explore and interact with spatial data in a truly immersive, integrated way.
 
