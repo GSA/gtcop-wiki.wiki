@@ -1,10 +1,10 @@
 
 
-**December 2025: Wherobots, The Spatial Intelligence Cloud, from the original creators of Apache Sedona**
+**January 2026: Wherobots, The Spatial Intelligence Cloud, from the original creators of Apache Sedona**
 
-_Tuesday, December 9th, 2025 12:00 PM – 1 PM ET_
+_Tuesday, January 20th, 2026 12:00 PM – 1 PM ET_
 
-* [**Link To Video Recording**](https://youtu.be/4j48aOAl4gE)
+* **Link To Video Recording**: shared after event
 
 As investment in Earth Intelligence accelerates, the primary bottleneck has shifted from data collection to data processing, turning large volumes of raster, vector, and telemetry data into timely, decision-ready intelligence. In this session, [Wherobots](https://d5d8w804.na2.hs-sales-engage.com/Ctc/2P+23284/d5d8w804/Jks2-6qcW69sMD-6lZ3mMW7DvqFv3TjVQnW50hGD05l3RJtW6XZ1Lt5lmrbPW6bbnMT5-pLBRW2Xpxc_6KpDRHV2kp5f96VjfYW3rx74B7BpPxwW3_TRhM6lddd5W990qCc8jLdQqW92mMPt6Hq4pYW90VTn-2wB8DLVBSBcb181klGW7MsMq88xyHxpN44dY5LHP2w9W6Zrhw-8HTVtHW92vVqj1gYpZCW3wwWqp34YdlDW75WWTG67LLYLW5f2WGn15KrjvW2cWjlB5BplDnf2NZBNK04) introduces the Spatial Intelligence Cloud, a secure, cloud-native service designed for planetary-scale spatial analytics with high performance and operational reliability. Using real-world mission examples, the session shows how modern spatial infrastructure enables faster, repeatable outcomes without sacrificing openness or control.
 
