@@ -10,9 +10,9 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [January 2026: Wherobots](https://github.com/GSA/gtcop-wiki/wiki/January-2026:-The-Spatial-Intelligence-Cloud,-from-the-original-creators-of-Apache-Sedona)
-* February 2026: Iceberg
-* March 2026: Apache Sedona
-* April 2026: Geo AI
+* February 2026: Apache Iceberg
+* March 2026: tbd
+* April 2026: tbd
 * May 2026: CartoDB
 * June 2026: tbd
 
