@@ -9,7 +9,6 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [January 2026: Wherobots](https://github.com/GSA/gtcop-wiki/wiki/January-2026:-The-Spatial-Intelligence-Cloud,-from-the-original-creators-of-Apache-Sedona)
 * February 2026: Apache Iceberg
 * March 2026: Geo AI
 * April 2026: Geo AI
@@ -18,6 +17,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Past Events
 
+* [January 2026: Wherobots](https://github.com/GSA/gtcop-wiki/wiki/January-2026:-The-Spatial-Intelligence-Cloud,-from-the-original-creators-of-Apache-Sedona)
 * [December 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/December-2025:-Stitch3D)
 * November 2025: cancelled for gov't shutdown
 * October 2025: cancelled for gov't shutdown
