@@ -9,7 +9,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* February 2026: Apache Iceberg
+* [February 2026: Apache Iceberg](https://github.com/GSA/gtcop-wiki/wiki/February-2026:--Iceberg-Geo-Type:-Transforming-Geospatial-Data-Management-at-Scale)
 * March 2026: Geo AI (Mark G) 
 * April 2026: Geo AI
 * May 2026: Geo AI
