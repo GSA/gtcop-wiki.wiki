@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * March 2026: Geo AI discussion (Kwin/Hutch) 
-* April 2026: 
+* April 2026: Lean Coffee
 * May 2026: 
 * June 2026: tbd
 * July 2026: tbd
