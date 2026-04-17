@@ -9,14 +9,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* March 2026: Geo AI discussion (Kwin/Hutch) 
-* April 2026: Lean Coffee
+
+* [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
 * May 2026: 
 * June 2026: tbd
 * July 2026: tbd
 
 ## Past Events
 
+* March 2026: Geo AI discussion (Kwin/Hutch) 
 * [February 2026: Apache Iceberg](https://github.com/GSA/gtcop-wiki/wiki/February-2026:--Iceberg-Geo-Type:-Transforming-Geospatial-Data-Management-at-Scale)
 * [January 2026: Wherobots](https://github.com/GSA/gtcop-wiki/wiki/January-2026:-The-Spatial-Intelligence-Cloud,-from-the-original-creators-of-Apache-Sedona)
 * [December 2025: Stitch3D](https://github.com/GSA/gtcop-wiki/wiki/December-2025:-Stitch3D)
