@@ -2,7 +2,7 @@
 
 _Tuesday, May 19th, 2026 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: shared after event
+* [**Link To Video Recording**](https://youtu.be/oEeIHFEvQEE)
 
 Fusing Google's multi-modal intelligence with Vantor's real-time space hardware to build a planetary nervous system.
 
