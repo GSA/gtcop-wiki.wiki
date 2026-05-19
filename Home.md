@@ -11,7 +11,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 
 * [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
-* May 2026: 
+* [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
 * June 2026: tbd
 * July 2026: tbd
 
