@@ -10,13 +10,16 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 
-* [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
-* [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
-* June 2026: tbd
+
+* [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
 * July 2026: tbd
+* August 2026: tbd
+* September 2026: tbd
 
 ## Past Events
 
+* [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
+* [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
 * March 2026: Geo AI discussion (Kwin/Hutch) 
 * [February 2026: Apache Iceberg](https://github.com/GSA/gtcop-wiki/wiki/February-2026:--Iceberg-Geo-Type:-Transforming-Geospatial-Data-Management-at-Scale)
 * [January 2026: Wherobots](https://github.com/GSA/gtcop-wiki/wiki/January-2026:-The-Spatial-Intelligence-Cloud,-from-the-original-creators-of-Apache-Sedona)
