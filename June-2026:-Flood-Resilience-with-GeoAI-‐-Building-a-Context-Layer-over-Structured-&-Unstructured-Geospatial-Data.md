@@ -8,6 +8,8 @@ What if a policymaker could ask, "Which communities in Louisiana face the highes
 
 In this session, we'll demo exactly that and share the full code so you can deploy it in your own environment.
 
+https://github.com/qureshifawad/flood-resilience
+
 We combine four public data sources into a unified geospatial intelligence platform:
 
 * **Overture Maps Foundation** — 3.5 million building footprints for Louisiana, spatially indexed using H3 hexagonal grids for fast geospatial joins
