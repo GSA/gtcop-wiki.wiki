@@ -2,7 +2,7 @@
 
 _Tuesday, June 16th, 2026 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: posted after the event
+* [**Link To Video Recording**](https://www.youtube.com/watch?v=liAQI1SM-ps)
 
 What if a policymaker could ask, "Which communities in Louisiana face the highest compound flood and social vulnerability risk, and what does the state's mitigation plan say about them?" and get an answer in seconds, from a single interface, without writing a single line of SQL?
 
