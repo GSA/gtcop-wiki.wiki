@@ -9,15 +9,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-
-
-* [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
-* July 2026: tbd
+* [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
 * August 2026: tbd
 * September 2026: tbd
 
 ## Past Events
 
+* [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
 * [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
 * [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
 * March 2026: Geo AI discussion (Kwin/Hutch) 
