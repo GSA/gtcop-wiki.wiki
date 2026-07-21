@@ -10,7 +10,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 ## Upcoming Events
 
 * [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
-* August 2026: tbd
+* August 2026: Terraframe
 * September 2026: tbd
 
 ## Past Events
