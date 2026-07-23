@@ -9,12 +9,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
-* August 2026: Terraframe
+* [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/Auguts-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Mesh)
 * September 2026: tbd
+* October 2026: tbd
 
 ## Past Events
 
+* [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
 * [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
 * [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
 * [April 2026: Lean Coffee + Collaborative Vibe Coding Session](https://github.com/GSA/gtcop-wiki/wiki/April-2026:-Lean-Coffee---Collaborative-Vibe-Coding-Session)
