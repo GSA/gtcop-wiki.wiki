@@ -2,7 +2,7 @@
 
 _Tuesday, August 18th, 2026 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: to be shared after the event.
+* [**Link To Video Recording**](https://youtu.be/SIjkPzR7s7Y)
 
 Large language models have made it easier than ever to ask complex questions about our world, but AI cannot reliably reason over information it does not understand. Without authoritative data, explicit relationships, temporal context, and provenance linking answers back to their sources, AI is left to infer connections among disconnected datasets. For mission-critical domains such as disaster resilience and health, that is not sufficient.
 
