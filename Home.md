@@ -9,12 +9,15 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/Auguts-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Mesh)
-* September 2026: tbd
-* October 2026: tbd
+* September 2026: Lean Coffee
+* October 2026: USGS Commercial Imagery
+* [November 2026: GeoLibre: Cloud‐Native GIS in the Browser](https://github.com/GSA/gtcop-wiki/wiki/November-2026:-GeoLibre:-Cloud%E2%80%90Native-GIS-in-the-Browser)
+* December 2026: Holiday Lean Coffee!  
+* January 2027: 
 
 ## Past Events
 
+* [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/August-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Meshh)
 * [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
 * [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
 * [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
