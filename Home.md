@@ -13,7 +13,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 * October 2026: USGS Commercial Imagery
 * [November 2026: GeoLibre: Cloud‐Native GIS in the Browser](https://github.com/GSA/gtcop-wiki/wiki/November-2026:-GeoLibre:-Cloud%E2%80%90Native-GIS-in-the-Browser)
 * December 2026: Holiday Lean Coffee!  
-* January 2027: 
+* [January 2027: Using AI to Build and Maintain GeoLibre and Related Geospatial Products](https://github.com/GSA/gtcop-wiki/wiki/January-2027:-Using-AI-to-Build-and-Maintain-GeoLibre-and-Related-Geospatial-Products)
 
 ## Past Events
 
