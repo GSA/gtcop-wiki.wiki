@@ -6,6 +6,8 @@ _Tuesday, November 10th, 2026 12:00 PM – 1 PM ET_
 
 GeoLibre is a free, open-source, lightweight GIS platform for visualizing, exploring, and analyzing geospatial data in the browser. This talk will show what GeoLibre can do for practitioners: loading local and cloud-native datasets, interactive mapping, and practical Earth observation workflows, without requiring a heavy desktop GIS setup.
 
+Check it out, here: [https://geolibre.app/](https://geolibre.app/)
+
 **Speakers:**
 
 * **Dr. Qiusheng Wu** is an Associate Professor in the Department of Geography & Sustainability at the University of Tennessee, Knoxville, and an Amazon Scholar. He is the creator of GeoLibre and other widely used open-source geospatial tools, including geemap, leafmap, GeoAI, and GeoLibre. His work focuses on making cloud-based geospatial analytics and GeoAI more accessible and reproducible. 
