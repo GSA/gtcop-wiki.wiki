@@ -17,7 +17,7 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Past Events
 
-* [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/August-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Meshh)
+* [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/August-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Mesh)
 * [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
 * [June 2026: Flood Resilience with GeoAI ‐ Building a Context Layer over Structured & Unstructured Geospatial Data](https://github.com/GSA/gtcop-wiki/wiki/June-2026:-Flood-Resilience-with-GeoAI-%E2%80%90-Building-a-Context-Layer-over-Structured-&-Unstructured-Geospatial-Data)
 * [May 2026: Toward Agentic Geospatial AI ‐ Foundation Models Meet the Living Globe](https://github.com/GSA/gtcop-wiki/wiki/May-2026:-Toward-Agentic-Geospatial-AI-%E2%80%90-Foundation-Models-Meet-the-Living-Globe)
