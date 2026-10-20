@@ -3,6 +3,7 @@
 _Tuesday, October 20th, 2026 12:00 PM – 1 PM ET_
 
 * [**Link To Video Recording**](https://youtu.be/7XVSIm7z08c)
+* [**Link to Deck**](https://drive.google.com/file/d/1JiPMHCUXaLHu3JKtxCbYX6T5AuW5_NfC/view?usp=drive_link)
 
 This presentation provides an overview of NCAC Source, including access to commercial satellite data through a Federal nexus, the process for submitting collection requirements, and the tools and portals used to access available imagery.
  
