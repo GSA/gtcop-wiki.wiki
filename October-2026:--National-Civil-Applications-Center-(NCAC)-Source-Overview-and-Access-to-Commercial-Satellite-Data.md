@@ -2,13 +2,10 @@
 
 _Tuesday, October 20th, 2026 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: to be shared after event
-
+* [**Link To Video Recording**](https://youtu.be/7XVSIm7z08c)
 This presentation provides an overview of NCAC Source, including access to commercial satellite data through a Federal nexus, the process for submitting collection requirements, and the tools and portals used to access available imagery.
  
 This presentation provides an overview of the National Civil Applications Center (NCAC) Source and the commercial satellite data resources available to support Federal civil missions, research, and scientific applications. Attendees will learn about available commercial remote sensing capabilities, the process for submitting collection requirements, and the tools and portals used to discover and access satellite imagery. The presentation will also highlight the role of NCAC and the Civil Applications Committee in providing remote sensing capabilities to Federal agencies and eligible users with a Federal nexus.
-
-Check it out, here: [https://geolibre.app/](https://geolibre.app/)
 
 **Speakers:**
 
