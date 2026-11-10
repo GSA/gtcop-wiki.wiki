@@ -2,7 +2,7 @@
 
 _Tuesday, November 10th, 2026 12:00 PM – 1 PM ET_
 
-* **Link To Video Recording**: to be shared after event
+* [**Link To Video Recording**](https://youtu.be/c1AQX0S0rP8)
 * [**Quisheng's Slides**](https://assets.geolibre.app/slides/geolibre-gtcop)
 
 GeoLibre is a free, open-source, lightweight GIS platform for visualizing, exploring, and analyzing geospatial data in the browser. This talk will show what GeoLibre can do for practitioners: loading local and cloud-native datasets, interactive mapping, and practical Earth observation workflows, without requiring a heavy desktop GIS setup.
