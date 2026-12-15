@@ -9,13 +9,13 @@ The **Geospatial Technology Community of Practice (GtCoP)** will facilitate spre
 
 ## Upcoming Events
 
-* [October 2026: USGS Commercial Imagery](https://github.com/GSA/gtcop-wiki/wiki/October-2026:--National-Civil-Applications-Center-(NCAC)-Source-Overview-and-Access-to-Commercial-Satellite-Data)
-* [November 2026: GeoLibre: Cloud‐Native GIS in the Browser](https://github.com/GSA/gtcop-wiki/wiki/November-2026:-GeoLibre:-Cloud%E2%80%90Native-GIS-in-the-Browser)
 * December 2026: Holiday Lean Coffee!  
 * [January 2027: Using AI to Build and Maintain GeoLibre and Related Geospatial Products](https://github.com/GSA/gtcop-wiki/wiki/January-2027:-Using-AI-to-Build-and-Maintain-GeoLibre-and-Related-Geospatial-Products)
 
 ## Past Events
 
+* [November 2026: GeoLibre: Cloud‐Native GIS in the Browser](https://github.com/GSA/gtcop-wiki/wiki/November-2026:-GeoLibre:-Cloud%E2%80%90Native-GIS-in-the-Browser)
+* [October 2026: USGS Commercial Imagery](https://github.com/GSA/gtcop-wiki/wiki/October-2026:--National-Civil-Applications-Center-(NCAC)-Source-Overview-and-Access-to-Commercial-Satellite-Data)
 * September 2026: Lean Coffee
 * [August 2026: From Spatial Knowledge Graphs to a Sustainable Spatial Knowledge Mesh](https://github.com/GSA/gtcop-wiki/wiki/August-2026:-From-Spatial-Knowledge-Graphs-to-a-Sustainable-Spatial-Knowledge-Mesh)
 * [July 2026: ORATOR](https://github.com/GSA/gtcop-wiki/wiki/July-2026:-ORATOR)
